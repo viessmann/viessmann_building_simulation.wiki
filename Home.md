@@ -1,1 +1,1 @@
-# Some additional information about the Viessmann Building Simulation
+Some additional information about the Viessmann Building Simulation.
