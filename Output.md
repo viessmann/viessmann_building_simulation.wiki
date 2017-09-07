@@ -30,3 +30,4 @@ The next 3 values (Heat-Energy, Water-Energy, Solar-Energy) represent the curren
 
 The last value (Energy-Consumption) is the accumulated energy consumption of this and all previous loops (if solar energy is bigger than the sum of the energy consumption by heating and warm water preparation, than this loop is set to zero).
 ## Example
+![](https://github.com/viessmann/viessmann_building_simulation/blob/master/images/output.png)
