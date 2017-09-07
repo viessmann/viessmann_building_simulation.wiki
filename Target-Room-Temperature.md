@@ -9,4 +9,5 @@ The target room temperature can be queried from a dynamodb table. Needed steps:
 * set strMode to "dynamodb" (line 69 of building_simulation_main_function.py)
 
 Structure of DynamoDB table:
+
 ![](https://github.com/viessmann/viessmann_building_simulation/blob/master/images/dynamodb.png)
