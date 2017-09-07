@@ -10,4 +10,4 @@ Temperature of the air in the surroundings of the house in centigrade.
 ### use_water
 1 if water is currently used and 0 if not.
 ## Example
-![](/images/input_data.png)
+![](https://github.com/viessmann/viessmann_building_simulation/blob/master/images/input_data.png)
